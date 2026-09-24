@@ -1,0 +1,230 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint - College Complaint System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #333;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 600px;
+            max-width: 90%;
+            margin: 40px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .icon {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        textarea {
+            height: 110px;
+            resize: vertical;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #1e3a8a;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #1e3a8a;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #162d6b;
+        }
+
+        #message {
+            text-align: center;
+            margin-top: 18px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            background: #1e3a8a;
+            color: white;
+            padding: 12px;
+            font-size: 13px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎓 College Complaint System</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="submit-complaint.html">Submit Complaint</a>
+        <a href="track-complaint.html">Track Complaint</a>
+        <a href="admin-login.html">Admin Login</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="icon">📝</div>
+
+        <h1>Submit Your Complaint</h1>
+
+        <p class="subtitle">
+            Please fill in the details below to register your complaint.
+        </p>
+
+        <form id="complaintForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter your name" required>
+
+            <label>Roll Number</label>
+            <input type="text" id="rollNumber" placeholder="Enter your roll number" required>
+
+            <label>Email Address</label>
+
+            <label>Complaint Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option>Academic</option>
+                <option>Infrastructure</option>
+                <option>Hostel</option>
+                <option>Library</option>
+                <option>Transport</option>
+                <option>Other</option>
+            </select>
+
+            <label>Complaint Subject</label>
+            <input type="text" id="subject" placeholder="Enter complaint subject" required>
+
+            <label>Complaint Description</label>
+            <textarea id="description"
+                placeholder="Describe your complaint in detail..."
+                required></textarea>
+
+            <button type="submit">Submit Complaint</button>
+
+        </form>
+
+        <div id="message"></div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 College Student Complaint Management System
+</footer>
+
+<script>
+
+document.getElementById("complaintForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    // Demo Complaint ID
+    let complaintID = "CMP" + Math.floor(1000 + Math.random() * 9000);
+
+    document.getElementById("message").innerHTML =
+        "✅ Complaint submitted successfully!<br>" +
+        "Your Complaint ID is: <b>" + complaintID + "</b>";
+
+    document.getElementById("message").style.color = "green";
+
+    document.getElementById("complaintForm").reset();
+
+});
+
+</script>
+
+</body>
+</html>
+```

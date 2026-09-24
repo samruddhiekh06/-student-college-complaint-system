@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Student Complaint Management System</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f8fc;
+            color: #333;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            padding: 18px 45px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #bfdbfe;
+        }
+
+        /* Main */
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .student-icon {
+            font-size: 70px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            color: #1e3a8a;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #666;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            background-color: #1e3a8a;
+            color: white;
+            text-decoration: none;
+            padding: 13px 25px;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .button:hover {
+            background-color: #172554;
+        }
+
+        /* Features */
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .card-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .card h3 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* Footer */
+
+        footer {
+            margin-top: 60px;
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 18px 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            🎓 College Complaint System
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="submit-complaint.html">
+                Submit Complaint
+            </a>
+
+            <a href="track-complaint.html">
+                Track Complaint
+            </a>
+
+            <a href="admin-login.html">
+                Admin Login
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Home Section -->
+
+    <section class="hero">
+
+        <div class="student-icon">
+            👨‍🎓
+        </div>
+
+        <h1>
+            College Student Complaint Management System
+        </h1>
+
+        <p>
+            This system allows college students to register
+            their complaints online and easily track the
+            status of their complaints.
+        </p>
+
+        <a href="submit-complaint.html" class="button">
+            📝 Submit Complaint
+        </a>
+
+    </section>
+
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <div class="card">
+
+            <div class="card-icon">
+                📝
+            </div>
+
+            <h3>
+                Easy Complaint
+            </h3>
+
+            <p>
+                Students can easily submit their complaints
+                online using a simple complaint form.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🔍
+            </div>
+
+            <h3>
+                Track Status
+            </h3>
+
+            <p>
+                Students can check the current status of
+                their submitted complaints.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                ✅
+            </div>
+
+            <h3>
+                Quick Response
+            </h3>
+
+            <p>
+                Admin can view complaints and update their
+                status after solving the problem.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        © 2026 College Student Complaint Management System
+
+    </footer>
+
+</body>
+
+</html>
+```
+

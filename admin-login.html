@@ -1,0 +1,454 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+
+        body {
+            background: #f5f8fc;
+            color: #333;
+        }
+
+
+        /* Header */
+
+        header {
+            height: 65px;
+
+            background: #1e3a8a;
+            color: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 45px;
+        }
+
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+
+        .logo span {
+            font-size: 23px;
+        }
+
+
+        .logo h2 {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+
+            margin-left: 20px;
+
+            font-size: 14px;
+        }
+
+
+        nav a:hover {
+            color: #bfdbfe;
+        }
+
+
+        /* Main */
+
+        .main {
+            min-height: 470px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 40px 20px;
+        }
+
+
+        /* Login Card */
+
+        .login-card {
+            width: 390px;
+
+            background: white;
+
+            padding: 35px;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 4px 18px rgba(0,0,0,0.10);
+
+            text-align: center;
+        }
+
+
+        .admin-icon {
+            font-size: 55px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .login-card h1 {
+            color: #1e3a8a;
+
+            font-size: 25px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .login-card p {
+            color: #666;
+
+            font-size: 14px;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* Form */
+
+        .form-group {
+            text-align: left;
+
+            margin-bottom: 18px;
+        }
+
+
+        label {
+            display: block;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            margin-bottom: 7px;
+        }
+
+
+        input {
+            width: 100%;
+
+            padding: 12px;
+
+            border: 1px solid #ccc;
+
+            border-radius: 6px;
+
+            font-size: 14px;
+
+            outline: none;
+        }
+
+
+        input:focus {
+            border-color: #1e3a8a;
+        }
+
+
+        /* Login Button */
+
+        button {
+            width: 100%;
+
+            padding: 12px;
+
+            background: #1e3a8a;
+
+            color: white;
+
+            border: none;
+
+            border-radius: 6px;
+
+            font-size: 15px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+
+        button:hover {
+            background: #172554;
+        }
+
+
+        /* Message */
+
+        #message {
+            margin-top: 15px;
+
+            font-size: 13px;
+
+            display: none;
+        }
+
+
+        /* Footer */
+
+        footer {
+            background: #1e3a8a;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 13px;
+
+            font-size: 12px;
+        }
+
+
+        /* Mobile */
+
+        @media (max-width: 700px) {
+
+            header {
+                height: auto;
+
+                padding: 15px 20px;
+
+                flex-direction: column;
+
+                gap: 12px;
+            }
+
+
+            nav a {
+                margin: 0 6px;
+            }
+
+
+            .login-card {
+                width: 95%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <span>🎓</span>
+
+            <h2>College Complaint System</h2>
+
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="submit-complaint.html">
+                Submit Complaint
+            </a>
+
+            <a href="track-complaint.html">
+                Track Complaint
+            </a>
+
+            <a href="admin-login.html">
+                Admin Login
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main -->
+
+    <section class="main">
+
+
+        <div class="login-card">
+
+
+            <div class="admin-icon">
+                🔐
+            </div>
+
+
+            <h1>
+                Admin Login
+            </h1>
+
+
+            <p>
+                Login to manage student complaints.
+            </p>
+
+
+
+            <!-- Login Form -->
+
+            <form onsubmit="loginAdmin(event)">
+
+
+                <div class="form-group">
+
+                    <label for="username">
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter username"
+                        required>
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter password"
+                        required>
+
+                </div>
+
+
+
+                <button type="submit">
+                    Login
+                </button>
+
+
+            </form>
+
+
+
+            <div id="message"></div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        © 2026 College Student Complaint Management System
+
+    </footer>
+
+
+
+    <script>
+
+        function loginAdmin(event) {
+
+            event.preventDefault();
+
+
+            let username =
+                document.getElementById("username").value;
+
+            let password =
+                document.getElementById("password").value;
+
+            let message =
+                document.getElementById("message");
+
+
+            /*
+               Temporary demo login.
+
+               Later we will connect this
+               with PHP + MySQL.
+            */
+
+            if (
+                username === "admin" &&
+                password === "admin123"
+            ) {
+
+                message.style.display = "block";
+
+                message.style.color = "green";
+
+                message.innerHTML =
+                    "Login successful!";
+
+            }
+
+            else {
+
+                message.style.display = "block";
+
+                message.style.color = "red";
+
+                message.innerHTML =
+                    "Invalid username or password.";
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-
+```

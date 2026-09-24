@@ -1,0 +1,156 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Complaint</title>
+
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif;margin:0;padding:0}
+
+body{background:#f5f8fc}
+
+header{
+background:#1e3a8a;
+color:white;
+padding:18px 45px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{font-size:19px;font-weight:bold}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+}
+
+.container{
+width:500px;
+max-width:92%;
+margin:70px auto;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.icon{font-size:45px}
+
+h1{
+color:#1e3a8a;
+margin:12px 0;
+}
+
+p{
+color:#666;
+margin-bottom:25px;
+font-size:14px;
+}
+
+input{
+width:100%;
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+margin-bottom:15px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#1e3a8a;
+color:white;
+border:0;
+border-radius:6px;
+cursor:pointer;
+}
+
+#result{
+margin-top:20px;
+font-weight:bold;
+line-height:1.8;
+}
+
+footer{
+margin-top:80px;
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:13px;
+font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🎓 College Complaint System</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="submit-complaint.html">Submit Complaint</a>
+<a href="track-complaint.html">Track Complaint</a>
+<a href="admin-login.html">Admin Login</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<div class="icon">🔍</div>
+
+<h1>Track Your Complaint</h1>
+
+<p>Enter your Complaint ID to check the status.</p>
+
+<input type="text" id="complaintID" placeholder="Example: CMP1001">
+
+<button onclick="trackComplaint()">Track Complaint</button>
+
+<div id="result"></div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 College Student Complaint Management System
+</footer>
+
+<script>
+function trackComplaint(){
+
+let id=document.getElementById("complaintID").value;
+
+if(id==""){
+document.getElementById("result").innerHTML="Please enter Complaint ID.";
+return;
+}
+
+document.getElementById("result").innerHTML=
+"Complaint ID: "+id+
+"<br>Status: ⏳ Pending";
+
+}
+</script>
+
+</body>
+</html>
+```
+
+
+
